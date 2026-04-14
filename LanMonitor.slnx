@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <Project Path="LanMonitor.UI/LanMonitor.UI.csproj" Id="3a397f75-58b1-4bb6-a1bb-b582654d3697" />
+  </Folder>
+  <Project Path="LanMonitor.Core/LanMonitor.Core.csproj" />
+  <Project Path="LanMonitor.Data/LanMonitor.Data.csproj" />
+</Solution>
